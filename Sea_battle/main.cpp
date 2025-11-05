@@ -5,6 +5,7 @@ void InitBoard(){}
 void PrintBoard(){}
 void PlaceShips(){}
 bool IsValidPlacement(){}
+bool ShootAt(){}
 
 int main()
 {
