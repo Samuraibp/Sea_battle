@@ -5,6 +5,7 @@ bool IsShipDestroyed(){}
 bool IsGameOver(){}
 void EnemyMove(){}
 void MarkHit(){}
+void MarkMiss(){}
 
 int main()
 {
