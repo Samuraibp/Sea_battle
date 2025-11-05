@@ -4,6 +4,7 @@ using namespace std;
 bool IsShipDestroyed(){}
 bool IsGameOver(){}
 void EnemyMove(){}
+void MarkHit(){}
 
 int main()
 {
